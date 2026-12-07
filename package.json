@@ -1,0 +1,1 @@
+{"dependencies":{"ethers":"^6.17.0"},"description":"Pharos Atlantic native sponsored transaction (type 0x53) SDK and quota policy sponsor","devDependencies":{"solc":"^0.8.30"},"name":"pharos-gasless","private":true,"scripts":{"compile":"node scripts/compile.mjs","test":"node --test"},"type":"module","version":"0.1.0"}
